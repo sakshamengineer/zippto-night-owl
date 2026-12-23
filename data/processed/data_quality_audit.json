@@ -1,0 +1,22 @@
+{
+  "raw_rows": 340249,
+  "raw_unique_order_ids": 336547,
+  "raw_exact_duplicate_rows": 1133,
+  "rows_after_exact_deduplication": 339116,
+  "duplicate_id_rows_removed_after_exact_dedup": 2569,
+  "canonical_rows_before_test_exclusion": 336547,
+  "utc_timestamp_rows": 102044,
+  "naive_timestamp_rows_assumed_ist": 237072,
+  "refund_rows_after_deduplication": 10005,
+  "test_rows_excluded": 900,
+  "clean_events_rows": 335647,
+  "delivered_non_test_orders": 316981,
+  "distinct_cities": [
+    "Bengaluru",
+    "Gurugram",
+    "Hyderabad",
+    "Mumbai"
+  ],
+  "timestamp_assumption": "Z timestamps converted from UTC to Asia/Kolkata; timezone-naive app timestamps assumed to be IST.",
+  "deduplication_rule": "Exact duplicate rows removed first. Remaining IDs were checked across business fields; app preferred over legacy_pos."
+}
